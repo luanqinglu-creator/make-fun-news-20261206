@@ -1,7 +1,11 @@
 # Sum up 6 December's world news in one image
 
+[![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![Rank](https://make.fun/badge/news-image-20261206/luanqinglu-creator/make-fun-news-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![Reward](https://make.fun/badge/news-image-20261206/luanqinglu-creator/make-fun-news-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+
 make.fun bounty: **Sum up 6 December's world news in one image**
-https://make.fun/bounty/news-image-20261206
+[make.fun bounty page](https://make.fun/bounty/news-image-20261206)
 
 - Reward: $100 USDC in escrow, shared by the 50 best entries
   (1st $20, 2nd $12, 3rd $6, 4th–10th $2 each, 11th–50th $1.20 each)
